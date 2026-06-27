@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MiniProductos.Api/MiniProductos.Api.csproj" />
+  <Project Path="MiniProductos.Application/MiniProductos.Application.csproj" />
+  <Project Path="MiniProductos.Domain/MiniProductos.Domain.csproj" />
+  <Project Path="MiniProductos.Infrastructure/MiniProductos.Infrastructure.csproj" />
+</Solution>
